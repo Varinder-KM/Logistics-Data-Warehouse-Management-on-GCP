@@ -94,7 +94,7 @@ The workflow includes these task stages:
 ## Demonstration
 
 ▶️ **Project Demonstration:** [Watch the YouTube
-demo](ADD_YOUTUBE_DEMONSTRATION_LINK_HERE)
+demo](https://youtu.be/nSOQvO7MiaU?si=awfTzx1NRuPXrZZT)
 
 Replace the placeholder above with the shareable YouTube URL for the
 project walkthrough.
